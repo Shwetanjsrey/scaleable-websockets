@@ -1,0 +1,65 @@
+.main {
+  min-height: 100vh;
+  padding: 4rem;
+  background: #f8fafc;
+  color: #111827;
+}
+
+.hero {
+  max-width: 54rem;
+  margin-bottom: 3rem;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  margin-bottom: 0.8rem;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 7vw, 5rem);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  color: #475569;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  min-height: 11rem;
+  padding: 1.25rem;
+}
+
+.card span {
+  color: #f59e0b;
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+}
+
+.card p {
+  color: #1f2937;
+  line-height: 1.65;
+}
+
+@media (max-width: 720px) {
+  .main {
+    padding: 2rem 1.25rem;
+  }
+}
