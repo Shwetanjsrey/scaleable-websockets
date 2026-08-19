@@ -118,3 +118,4 @@ NEXT_PUBLIC_SOCKET_URL=http://localhost:8000
 ## Notes
 
 Do not commit your real `.env` file. If Docker Desktop is not running, the server will not be able to connect to Redis, Kafka, or PostgreSQL. Start Docker Desktop first, then run `yarn infra:up`.
+Faulty right now working on making this work right now. will update soon.
